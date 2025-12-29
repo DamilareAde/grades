@@ -1,0 +1,51 @@
+name: grade_simulator
+description: A Clean Architecture Grade Simulator for Caleb University students.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management (Manual Providers)
+  flutter_riverpod: ^2.5.1
+  # Removed riverpod_annotation (We will write providers manually)
+
+  # Database (Local Storage)
+  isar: ^3.1.0
+  isar_flutter_libs: ^3.1.0
+
+  # Utilities
+  path_provider: ^2.1.2
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.6
+  intl: ^0.20.2
+  fl_chart: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generators
+  build_runner: ^2.4.8
+  isar_generator: ^3.1.0
+  
+  # Removed riverpod_generator, custom_lint, riverpod_lint to fix conflict
+  
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true  <-- THIS MUST BE TRUE
+  image_path: "assets/icon.png" 
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+  
